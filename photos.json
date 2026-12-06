@@ -1,0 +1,47 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "b2/imgs/droege-lawn-care/6.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "Large lawn mowed in fanned stripes with tree shadows in the foreground and a row of trees behind",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "b2/imgs/droege-lawn-care/0.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Concrete walkway with brick border, rock edging and dark mulch beds, leading to a wooded driveway",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "b2/imgs/droege-lawn-care/1.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Front lawn mowed in straight stripes running toward a street under large trees",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "b2/imgs/droege-lawn-care/5.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Striped lawn with a wide pile of fallen leaves and a mower at the far end",
+    "by_owner": null,
+    "author": ""
+  },
+  {
+    "img": "work-4.webp",
+    "source_file": "b2/imgs/droege-lawn-care/2.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Freshly cut bed edge with bare soil along the front of a stone and gray-sided house",
+    "by_owner": null,
+    "author": ""
+  }
+]
